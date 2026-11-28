@@ -259,3 +259,5 @@ table.cmp th:first-child{background:var(--paper2);z-index:2}
 .feat td,.feat th{font-size:13.5px;white-space:nowrap}
 .rule,.rules-layout>div,.poem,.flow{min-width:0}
 main{overflow-x:clip}
+
+.sibling{margin-top:38px;padding:14px 18px;border:1px dashed var(--line);border-radius:12px;font-family:var(--serif);color:var(--ink2)}

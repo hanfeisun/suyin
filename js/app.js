@@ -207,7 +207,8 @@ function pageHome() {
   <div class="sec-title"><h2>先听三个例子</h2><span>规律是这样被发现的</span></div>
   <div class="cards">
     ${window.TEASERS.map(t => `<a class="card" href="#/rules/${t.r}"><h3>${t.h}</h3><p>${t.p}</p></a>`).join("")}
-  </div>`;
+  </div>
+  <p class="sibling">姊妹站：<a href="https://hanfeisun.github.io/suyin-en/">溯音 · 英语语音六千年</a> —— 同样的做法讲英语：从原始印欧语、古英语、中古英语到今天二十三种口音，旁及德语、法语、西班牙语等亲属语言。</p>`;
   $("#picker").onclick = e => {
     const b = e.target.closest("button"); if (!b) return;
     $$("#picker button").forEach(x => x.classList.toggle("on", x === b));
