@@ -261,3 +261,21 @@ table.cmp th:first-child{background:var(--paper2);z-index:2}
 main{overflow-x:clip}
 
 .sibling{margin-top:38px;padding:14px 18px;border:1px dashed var(--line);border-radius:12px;font-family:var(--serif);color:var(--ink2)}
+
+/* ---------- 配图 ---------- */
+.pic{float:right;clear:right;width:min(40%,360px);margin:4px 0 12px 24px}
+.pic.tall{width:min(30%,250px)}
+.pic img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:var(--paper2);cursor:zoom-in}
+.pic figcaption{margin-top:6px;font-size:12.5px;line-height:1.65;color:var(--ink3)}
+.pic figcaption a{color:inherit;opacity:.7;white-space:nowrap;margin-left:2px}
+.pic figcaption a:hover{opacity:1}
+.stage-panel::after,.rule::after,.poem::after{content:"";display:block;clear:both}
+.rule>.tbl-tools,.rule>.tblwrap,.rule>h3{clear:both}
+.poem .pic{margin-top:18px}
+.poem .pic.wide{float:none;width:100%;margin:18px 0 6px}
+.lightbox{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(20,16,12,.86);cursor:zoom-out}
+.lightbox img{max-width:100%;max-height:100%;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+@media(max-width:720px){
+  .pic,.pic.tall{float:none;width:100%;margin:12px auto}
+  .pic.tall{max-width:280px!important}
+}
